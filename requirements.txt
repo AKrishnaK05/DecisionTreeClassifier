@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+gradio
+scikit-learn
+joblib
+requests
+pydantic
+pandas
