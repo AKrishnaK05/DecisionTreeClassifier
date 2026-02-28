@@ -3,7 +3,7 @@ import requests
 import json
 
 # API URL
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "http://127.0.0.1:8001/predict"
 
 def get_prediction(sepal_length, sepal_width, petal_length, petal_width):
     """
